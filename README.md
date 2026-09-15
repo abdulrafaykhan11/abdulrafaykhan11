@@ -6,13 +6,13 @@
 
 - 🔭 I'm currently working on **laravel project**
 
-- 🌱 I'm currently learning **Laravel**
+- 🌱 I'm currently learning **.NET**
 
 - 👯 I'm looking to collaborate on **open source project**
 
 - 🤝 I'm looking for help with **learning AI/ML**
 
-- 💬 Ask me about **php mysql js html css**
+- 💬 Ask me about **php mysql js html css laravel wordpress**
 
 - 📫 How to reach me **abdulrafayaptech32@gmail.com**
 
